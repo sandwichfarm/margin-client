@@ -1,0 +1,11 @@
+{
+  "name": "@sandwichfarm/margin-client",
+  "version": "0.1.0",
+  "description": "Place Margin editorial notes in a changing draft.",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "repository": "github:sandwichfarm/margin-client",
+  "license": "MIT"
+}
